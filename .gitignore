@@ -1,0 +1,12 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+.ruff_cache/
+*.py[cod]
+*$py.class
+
+data/
+checkpoints/
+predictions/
+paper_data/
+paper_data_annotated/
+paper_data_annotated_clean/
